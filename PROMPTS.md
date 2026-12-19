@@ -217,5 +217,13 @@ export function intakeLineToWorkloadLine(
 
 ## What I tried that didn't work
 
-<!-- TODO: Fill in after testing live intake prompts against real plain-English descriptions, ambiguous token estimates, and adversarial inputs. -->
-- TODO: Document prompt variations, model alias edge cases, or schema parsing failures encountered during live route testing.
+*Search of git history (`git log`: commits `1233eb9`..`96da404`) and workspace conversation history found **0** `fix:` or `test:` commits and **0** real live-LLM intake prompt or schema failures (all intake route runs in tests used mocked `llmClient`/`fetch`, and preventative malformed-JSON, out-of-bounds, unknown-model, and delimiter-escape cases were added directly in `dd5f21a` in `tests/intake-schema.test.ts` and `tests/intake-route.test.ts`). Add real observed failures below after testing against a live `LLM_API_KEY`:*
+
+1. **NEEDS MY INPUT**
+   - **Input that failed:** NEEDS MY INPUT
+   - **What went wrong:** NEEDS MY INPUT
+   - **Fix & commit hash:** NEEDS MY INPUT
+2. **NEEDS MY INPUT**
+   - **Input that failed:** NEEDS MY INPUT
+   - **What went wrong:** NEEDS MY INPUT
+   - **Fix & commit hash:** NEEDS MY INPUT
